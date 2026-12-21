@@ -1,12 +1,13 @@
 # ChessStudyPacks · 24 problemas de ajedrez · 1200–1600 · ES
 
-Elige un idioma e importa el archivo APKG en Anki. Antes de ver la solución, calcula la respuesta rival y tu siguiente jugada. Identifica el tema y explica la idea. Imprime las páginas 1–4 para practicar. Las soluciones empiezan en la página 5. Abre el PGN comentado en un visor de ajedrez.
+Imprime en A4 o US Letter. Haz clic en el número del problema para ver la solución y en el de la solución para volver. Escanea el código QR para saber más sobre el cuaderno.
 
 Al mostrar la respuesta verás la posición final. Toca una jugada para ver la posición resultante o «Inicio» para volver a la inicial.
 
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-ES.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-ES.apkg)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-ES.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-ES.pdf)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-ES.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-ES.pgn)
+- [ChessStudyPacks - 24 problemas de ajedrez 1200-1600 - Cuaderno A4.pdf](ChessStudyPacks%20-%2024%20problemas%20de%20ajedrez%201200-1600%20-%20Cuaderno%20A4.pdf)
+- [ChessStudyPacks - 24 problemas de ajedrez 1200-1600 - Cuaderno US Letter.pdf](ChessStudyPacks%20-%2024%20problemas%20de%20ajedrez%201200-1600%20-%20Cuaderno%20US%20Letter.pdf)
+- [ChessStudyPacks - 24 problemas de ajedrez 1200-1600 - Mazo de Anki.apkg](ChessStudyPacks%20-%2024%20problemas%20de%20ajedrez%201200-1600%20-%20Mazo%20de%20Anki.apkg)
+- [ChessStudyPacks - 24 problemas de ajedrez 1200-1600 - Ejercicios.pgn](ChessStudyPacks%20-%2024%20problemas%20de%20ajedrez%201200-1600%20-%20Ejercicios.pgn)
 
 ## Cuaderno de origen
 
@@ -16,7 +17,7 @@ Al mostrar la respuesta verás la posición final. Toca una jugada para ver la p
 - Tácticas de la defensa siciliana · 1400–1600 (4)
 - Tácticas del gambito de dama rehusado · 1400–1600 (4)
 
-## [CSV · ChessStudyPacks-Ply-Depth-66-Worksheets-ES.csv](ChessStudyPacks-Ply-Depth-66-Worksheets-ES.csv)
+## [CSV · ChessStudyPacks - 66 fichas - ES.csv](ChessStudyPacks%20-%2066%20fichas%20-%20ES.csv)
 
 12 problemas por nivel. La puntuación de Lichess corresponde a los problemas, no a los jugadores. El CSV aparte recoge 396 posiciones de 66 fichas. La media cuenta las jugadas de cada bando por separado y excluye la jugada previa. La longitud no determina por sí sola la dificultad.
 

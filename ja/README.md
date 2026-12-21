@@ -1,12 +1,13 @@
 # ChessStudyPacks · チェスの練習問題24問 · 1200–1600 · JA
 
-言語を一つ選び、APKGファイルをAnkiに読み込みます。答えを見る前に相手の応手と自分の次の手を読みましょう。答えを見たら、戦術の名前と成立する理由を説明してみましょう。練習には1〜4ページを印刷してください。解答は5ページからです。解説付きPGNはチェス用ビューアで開けます。
+A4またはUS Letterで印刷できます。問題番号をクリックすると解答に進み、解答番号をクリックすると問題に戻ります。QRコードを読み取ると、対応する問題集の詳細を確認できます。
 
 答えを表示すると最終局面が現れます。各手をタップするとその手を指した直後の局面に、「初期局面」をタップすると問題図に戻ります。
 
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.apkg)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pdf)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pgn)
+- [ChessStudyPacks - チェスの練習問題24問 1200-1600 - 問題集 A4.pdf](ChessStudyPacks%20-%20%E3%83%81%E3%82%A7%E3%82%B9%E3%81%AE%E7%B7%B4%E7%BF%92%E5%95%8F%E9%A1%8C24%E5%95%8F%201200-1600%20-%20%E5%95%8F%E9%A1%8C%E9%9B%86%20A4.pdf)
+- [ChessStudyPacks - チェスの練習問題24問 1200-1600 - 問題集 US Letter.pdf](ChessStudyPacks%20-%20%E3%83%81%E3%82%A7%E3%82%B9%E3%81%AE%E7%B7%B4%E7%BF%92%E5%95%8F%E9%A1%8C24%E5%95%8F%201200-1600%20-%20%E5%95%8F%E9%A1%8C%E9%9B%86%20US%20Letter.pdf)
+- [ChessStudyPacks - チェスの練習問題24問 1200-1600 - Ankiデッキ.apkg](ChessStudyPacks%20-%20%E3%83%81%E3%82%A7%E3%82%B9%E3%81%AE%E7%B7%B4%E7%BF%92%E5%95%8F%E9%A1%8C24%E5%95%8F%201200-1600%20-%20Anki%E3%83%87%E3%83%83%E3%82%AD.apkg)
+- [ChessStudyPacks - チェスの練習問題24問 1200-1600 - 練習問題.pgn](ChessStudyPacks%20-%20%E3%83%81%E3%82%A7%E3%82%B9%E3%81%AE%E7%B7%B4%E7%BF%92%E5%95%8F%E9%A1%8C24%E5%95%8F%201200-1600%20-%20%E7%B7%B4%E7%BF%92%E5%95%8F%E9%A1%8C.pgn)
 
 ## 収録教材
 
@@ -16,7 +17,7 @@
 - シシリアン・ディフェンスの戦術 · 1400–1600 (4)
 - クイーンズ・ギャンビット・ディクラインドの戦術 · 1400–1600 (4)
 
-## [CSV · ChessStudyPacks-Ply-Depth-66-Worksheets-JA.csv](ChessStudyPacks-Ply-Depth-66-Worksheets-JA.csv)
+## [CSV · ChessStudyPacks - 66枚のワークシート - JA.csv](ChessStudyPacks%20-%2066%E6%9E%9A%E3%81%AE%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88%20-%20JA.csv)
 
 各レーティング帯に12問あります。Lichessの数値はプレイヤーではなく問題のレーティングです。別添のCSVは66枚のワークシートに収録された396局面の統計です。平均手数は白黒の着手を別々に数え、問題直前の手は含めません。手数だけでは難易度は決まりません。
 

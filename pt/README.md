@@ -1,12 +1,13 @@
 # ChessStudyPacks · 24 problemas de xadrez · 1200–1600 · PT
 
-Escolhe um idioma e importa o ficheiro APKG no Anki. Antes de veres a solução, calcula a resposta do adversário e o teu lance seguinte. Identifica o tema e explica a ideia. Imprime as páginas 1–4 para praticar. As soluções começam na página 5. Abre o PGN comentado num programa de xadrez.
+Imprime em A4 ou US Letter. Clica no número do problema para veres a solução e no da solução para voltares ao problema. Lê o código QR para saberes mais sobre o caderno.
 
 Mostra a resposta para veres a posição final. Toca num lance para veres a posição resultante ou em «Início» para reveres a posição inicial.
 
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.apkg)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pdf)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pgn)
+- [ChessStudyPacks - 24 problemas de xadrez 1200-1600 - Caderno A4.pdf](ChessStudyPacks%20-%2024%20problemas%20de%20xadrez%201200-1600%20-%20Caderno%20A4.pdf)
+- [ChessStudyPacks - 24 problemas de xadrez 1200-1600 - Caderno US Letter.pdf](ChessStudyPacks%20-%2024%20problemas%20de%20xadrez%201200-1600%20-%20Caderno%20US%20Letter.pdf)
+- [ChessStudyPacks - 24 problemas de xadrez 1200-1600 - Baralho do Anki.apkg](ChessStudyPacks%20-%2024%20problemas%20de%20xadrez%201200-1600%20-%20Baralho%20do%20Anki.apkg)
+- [ChessStudyPacks - 24 problemas de xadrez 1200-1600 - Exercícios.pgn](ChessStudyPacks%20-%2024%20problemas%20de%20xadrez%201200-1600%20-%20Exerc%C3%ADcios.pgn)
 
 ## Caderno de origem
 
@@ -16,7 +17,7 @@ Mostra a resposta para veres a posição final. Toca num lance para veres a posi
 - Táticas da defesa siciliana · 1400–1600 (4)
 - Táticas do gambito da dama recusado · 1400–1600 (4)
 
-## [CSV · ChessStudyPacks-Ply-Depth-66-Worksheets-PT.csv](ChessStudyPacks-Ply-Depth-66-Worksheets-PT.csv)
+## [CSV · ChessStudyPacks - 66 fichas - PT.csv](ChessStudyPacks%20-%2066%20fichas%20-%20PT.csv)
 
 12 problemas por intervalo. A classificação do Lichess refere-se aos problemas, não aos jogadores. O CSV separado abrange 396 posições de 66 fichas. A média conta os meios-lances sem incluir o lance anterior ao problema. A extensão da variante não determina, por si só, a dificuldade.
 

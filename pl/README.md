@@ -1,12 +1,13 @@
 # ChessStudyPacks · 24 zadania szachowe · 1200–1600 · PL
 
-Wybierz język i zaimportuj plik APKG do Anki. Zanim odsłonisz odpowiedź, oblicz odpowiedź przeciwnika i swój następny ruch. Nazwij motyw i wyjaśnij pomysł. Wydrukuj strony 1–4 do ćwiczeń. Rozwiązania zaczynają się na stronie 5. Otwórz plik PGN z komentarzami w programie szachowym.
+Wydrukuj w formacie A4 lub US Letter. Kliknij numer zadania, aby zobaczyć rozwiązanie, a numer rozwiązania, by wrócić. Zeskanuj kod QR, aby dowiedzieć się więcej o zeszycie.
 
 Odsłoń odpowiedź, aby zobaczyć końcową pozycję. Dotknij ruchu, by zobaczyć pozycję po nim, lub wybierz „Start”, aby wrócić do pozycji początkowej.
 
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.apkg)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pdf)
-- [ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pgn)
+- [ChessStudyPacks - 24 zadania szachowe 1200-1600 - Zeszyt ćwiczeń A4.pdf](ChessStudyPacks%20-%2024%20zadania%20szachowe%201200-1600%20-%20Zeszyt%20%C4%87wicze%C5%84%20A4.pdf)
+- [ChessStudyPacks - 24 zadania szachowe 1200-1600 - Zeszyt ćwiczeń US Letter.pdf](ChessStudyPacks%20-%2024%20zadania%20szachowe%201200-1600%20-%20Zeszyt%20%C4%87wicze%C5%84%20US%20Letter.pdf)
+- [ChessStudyPacks - 24 zadania szachowe 1200-1600 - Talia Anki.apkg](ChessStudyPacks%20-%2024%20zadania%20szachowe%201200-1600%20-%20Talia%20Anki.apkg)
+- [ChessStudyPacks - 24 zadania szachowe 1200-1600 - Zadania.pgn](ChessStudyPacks%20-%2024%20zadania%20szachowe%201200-1600%20-%20Zadania.pgn)
 
 ## Zeszyt źródłowy
 
@@ -16,7 +17,7 @@ Odsłoń odpowiedź, aby zobaczyć końcową pozycję. Dotknij ruchu, by zobaczy
 - Taktyka w obronie sycylijskiej · 1400–1600 (4)
 - Taktyka w nieprzyjętym gambicie hetmańskim · 1400–1600 (4)
 
-## [CSV · ChessStudyPacks-Ply-Depth-66-Worksheets-PL.csv](ChessStudyPacks-Ply-Depth-66-Worksheets-PL.csv)
+## [CSV · ChessStudyPacks - 66 arkuszy - PL.csv](ChessStudyPacks%20-%2066%20arkuszy%20-%20PL.csv)
 
 Po 12 zadań w każdym przedziale. Ranking Lichess dotyczy zadań, nie graczy. Osobny plik CSV obejmuje 396 pozycji z 66 arkuszy. Średnia obejmuje półruchy bez ruchu poprzedzającego zadanie. Sama długość nie przesądza o trudności.
 
