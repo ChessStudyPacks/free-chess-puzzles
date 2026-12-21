@@ -2,6 +2,8 @@
 
 Escolhe um idioma e importa o ficheiro APKG no Anki. Antes de veres a solução, calcula a resposta do adversário e o teu lance seguinte. Identifica o tema e explica a ideia. Imprime as páginas 1–4 para praticar. As soluções começam na página 5. Abre o PGN comentado num programa de xadrez.
 
+Mostra a resposta para veres a posição final. Toca num lance para veres a posição resultante ou em «Início» para reveres a posição inicial.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-PT.pgn)

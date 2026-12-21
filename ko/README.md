@@ -2,6 +2,8 @@
 
 언어 하나를 선택한 뒤 APKG 파일을 Anki로 가져오세요. 정답을 보기 전에 상대의 응수와 자신의 다음 수를 계산하세요. 정답을 확인한 뒤 전술의 이름과 원리를 설명해 보세요. 연습용으로 1~4쪽을 인쇄하세요. 정답은 5쪽부터입니다. 해설이 있는 PGN은 체스 뷰어로 열 수 있습니다.
 
+정답을 열면 마지막 포지션이 보입니다. 수를 누르면 그 수를 둔 직후의 포지션을, ‘시작’을 누르면 처음 포지션을 볼 수 있습니다.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-KO.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-KO.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-KO.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-KO.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-KO.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-KO.pgn)

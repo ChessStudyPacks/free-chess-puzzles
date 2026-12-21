@@ -2,6 +2,8 @@
 
 Scegli una lingua e importa il file APKG in Anki. Prima di girare la carta, calcola la risposta avversaria e la tua mossa successiva. Identifica il tema e spiega l’idea. Stampa le pagine 1–4 per esercitarti. Le soluzioni iniziano a pagina 5. Apri il PGN commentato in un programma di scacchi.
 
+Mostra la risposta per vedere la posizione finale. Tocca una mossa per vedere la posizione che ne risulta o «Inizio» per rivedere la posizione iniziale.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-IT.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-IT.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-IT.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-IT.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-IT.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-IT.pgn)

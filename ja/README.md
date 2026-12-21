@@ -2,6 +2,8 @@
 
 言語を一つ選び、APKGファイルをAnkiに読み込みます。答えを見る前に相手の応手と自分の次の手を読みましょう。答えを見たら、戦術の名前と成立する理由を説明してみましょう。練習には1〜4ページを印刷してください。解答は5ページからです。解説付きPGNはチェス用ビューアで開けます。
 
+答えを表示すると最終局面が現れます。各手をタップするとその手を指した直後の局面に、「初期局面」をタップすると問題図に戻ります。
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-JA.pgn)

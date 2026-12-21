@@ -2,6 +2,8 @@
 
 Choose one language. Import the .apkg file into Anki. Before revealing the answer, calculate the reply and your follow-up. Then name the pattern and explain why it works. Print pages 1–4 to practise; the key starts on page 5. Open the annotated PGN in a chess viewer.
 
+Show the answer to see the final position. Tap any move to see the board after it, or Start to compare with the original position.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-EN.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-EN.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-EN.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-EN.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-EN.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-EN.pgn)

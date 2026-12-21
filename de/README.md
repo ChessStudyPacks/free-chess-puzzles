@@ -2,6 +2,8 @@
 
 Wähle eine Sprache und importiere die APKG-Datei in Anki. Berechne die Antwort und deinen nächsten Zug, bevor du die Lösung aufdeckst. Benenne das Motiv und erkläre die Idee. Drucke die Seiten 1–4 zum Üben aus. Die Lösungen beginnen auf Seite 5. Öffne die kommentierte PGN-Datei in einem Schachprogramm.
 
+Decke die Antwort auf, um die Endstellung zu sehen. Tippe auf einen Zug für die Stellung danach oder auf „Start“ für die Ausgangsstellung.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-DE.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-DE.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-DE.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-DE.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-DE.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-DE.pgn)

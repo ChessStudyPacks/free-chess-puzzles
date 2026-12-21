@@ -1,6 +1,6 @@
 # ChessStudyPacks · 24 chess puzzles · 1200–1600
 
-Choose a language. Each edition contains the same 24 positions, with Anki cards, an annotated PGN and a printable worksheet with explanations. The original 66-worksheet [ply-depth dataset](guides.csv) is unchanged.
+Choose a language. Each edition contains the same 24 positions, with Anki cards, an annotated PGN and a printable worksheet with explanations. On reveal, the board shows the final position. Tap Start or any move to replay the solution offline. The original 66-worksheet [ply-depth dataset](guides.csv) is unchanged.
 
 - [English](en/README.md)
 - [Deutsch](de/README.md)

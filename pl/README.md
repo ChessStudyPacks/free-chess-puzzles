@@ -2,6 +2,8 @@
 
 Wybierz język i zaimportuj plik APKG do Anki. Zanim odsłonisz odpowiedź, oblicz odpowiedź przeciwnika i swój następny ruch. Nazwij motyw i wyjaśnij pomysł. Wydrukuj strony 1–4 do ćwiczeń. Rozwiązania zaczynają się na stronie 5. Otwórz plik PGN z komentarzami w programie szachowym.
 
+Odsłoń odpowiedź, aby zobaczyć końcową pozycję. Dotknij ruchu, by zobaczyć pozycję po nim, lub wybierz „Start”, aby wrócić do pozycji początkowej.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-PL.pgn)

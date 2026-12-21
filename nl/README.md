@@ -2,6 +2,8 @@
 
 Kies één taal en importeer het APKG-bestand in Anki. Bereken het antwoord van je tegenstander en je volgende zet voordat je de kaart omdraait. Benoem het motief en leg uit waarom het werkt. Print pagina 1–4 om te oefenen. De oplossingen beginnen op pagina 5. Open het PGN-bestand met uitleg in een schaakprogramma.
 
+Draai de kaart om voor de eindstelling. Tik op een zet om de stelling erna te zien of op ‘Begin’ voor de beginstelling.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-NL.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-NL.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-NL.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-NL.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-NL.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-NL.pgn)

@@ -2,6 +2,8 @@
 
 Choisis une langue et importe le fichier APKG dans Anki. Avant de retourner la carte, calcule la réponse adverse et ton coup suivant. Nomme le thème et explique l’idée. Imprime les pages 1 à 4 pour t’entraîner. Les solutions commencent en page 5. Ouvre le PGN commenté dans un logiciel d’échecs.
 
+Affiche la réponse pour voir la position finale. Touche un coup pour voir la position qui suit, ou « Départ » pour revoir la position initiale.
+
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-FR.apkg](ChessStudyPacks-24-Chess-Tactics-1200-1600-FR.apkg)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-FR.pdf](ChessStudyPacks-24-Chess-Tactics-1200-1600-FR.pdf)
 - [ChessStudyPacks-24-Chess-Tactics-1200-1600-FR.pgn](ChessStudyPacks-24-Chess-Tactics-1200-1600-FR.pgn)
